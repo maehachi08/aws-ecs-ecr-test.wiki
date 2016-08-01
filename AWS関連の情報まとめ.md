@@ -4,6 +4,7 @@ AWS CodePipelineを用いて、
 ビルドしたdockerイメージをECRに登録し、ECSクラスタを構築する
 
 (余力があれば以下を実施)
+
 javaの簡単なアプリを書いて、
 githubへpushされたことをAWS CodePipelineで検知し、
 パイプラインに定義したタスクを走らせること
